@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PGC Muridke – Contact Us</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"/>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="/">
+    <img src="{{ url_for('static', filename='pgc_logo.jpeg') }}" alt="PGC" style="height:36px;width:36px;object-fit:contain;border-radius:6px;vertical-align:middle;margin-right:6px;" onerror="this.style.display='none'"/>
+    PGC <span>Muridke</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/home">Home</a></li>
+    <li><a href="/programs">Programs</a></li>
+    <li><a href="/faculty">Faculty</a></li>
+    <li><a href="/contact" class="active">Contact Us</a></li>
+    <li><a href="/admin/login" style="color:var(--gold);border:1px solid var(--gold);padding:0.3rem 0.8rem;border-radius:6px;">Admin</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/home">Home</a><a href="/programs">Programs</a><a href="/faculty">Faculty</a><a href="/contact">Contact Us</a><a href="/admin/login">Admin</a>
+</div>
+<section id="contact">
+  <div class="contact-wrap">
+    <div>
+      <p class="section-tag">Get in Touch</p>
+      <h2 class="section-title" style="color:var(--white)">Contact <em style="color:var(--gold)">Us</em></h2>
+      <p style="color:rgba(255,255,255,0.7);line-height:1.7;margin-bottom:0.5rem;">Ready to start your journey? Reach out and our admissions team will guide you through every step.</p>
+      <div class="contact-info">
+        <div class="contact-row"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5 14.5 7.62 14.5 9 13.38 11.5 12 11.5z"/></svg>Punjab College Muridke, Main GT Road, Muridke, Punjab, Pakistan</div>
+        <div class="contact-row"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>admissions@pgcmuridke.com</div>
+        <div class="contact-row"><svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2c.28-.28.67-.36 1.02-.25 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.61 21 3 13.39 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>042-XXXXXXXX</div>
+      </div>
+    </div>
+    <div>
+      <p class="section-tag" style="margin-top:0">Send a Message</p>
+      <form class="contact-form" id="contactForm" novalidate>
+        <input type="text"  name="name"    placeholder="Your Full Name"/>
+        <input type="email" name="email"   placeholder="Email Address"/>
+        <input type="text"  name="program" placeholder="Program of Interest (e.g. BS Computer Science)"/>
+        <textarea           name="message" placeholder="Your message or query..."></textarea>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+<footer>
+  <p>© 2026 <strong>PGCMuridke.com</strong> · Punjab Group of Colleges, Muridke Campus · All Rights Reserved</p>
+  <p style="margin-top:0.4rem;">BS Computer Science &nbsp;·&nbsp; BS English &nbsp;·&nbsp; BS Zoology</p>
+</footer>
+<div class="toast" id="toast"></div>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

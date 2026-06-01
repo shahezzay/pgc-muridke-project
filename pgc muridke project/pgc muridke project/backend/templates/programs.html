@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PGC Muridke – BS Programs</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"/>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="/">
+    <img src="{{ url_for('static', filename='pgc_logo.jpeg') }}" alt="PGC" style="height:36px;width:36px;object-fit:contain;border-radius:6px;vertical-align:middle;margin-right:6px;" onerror="this.style.display='none'"/>
+    PGC <span>Muridke</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/home">Home</a></li>
+    <li><a href="/programs" class="active">Programs</a></li>
+    <li><a href="/faculty">Faculty</a></li>
+    <li><a href="/contact">Contact Us</a></li>
+    <li><a href="/admin/login" style="color:var(--gold);border:1px solid var(--gold);padding:0.3rem 0.8rem;border-radius:6px;">Admin</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/home">Home</a><a href="/programs">Programs</a><a href="/faculty">Faculty</a><a href="/contact">Contact Us</a><a href="/admin/login">Admin</a>
+</div>
+<section id="programs">
+  <p class="section-tag">Academic Offerings</p>
+  <h2 class="section-title" style="color:var(--white);">Our <em style="color:var(--gold)">BS Programs</em></h2>
+  <p class="section-body">Rigorous, industry-aligned four-year degree programs designed to create the next generation of professionals.</p>
+  <div class="programs-grid">
+    <div class="program-card reveal"><div class="program-num">01</div><span class="program-icon">💻</span><div class="program-name">BS Computer Science</div><p class="program-desc">Dive into algorithms, software engineering, artificial intelligence, databases, networking, and more.</p><a class="program-link" href="/contact">Apply Now →</a></div>
+    <div class="program-card reveal"><div class="program-num">02</div><span class="program-icon">📚</span><div class="program-name">BS English</div><p class="program-desc">A comprehensive study of literature, linguistics, creative writing, and communication.</p><a class="program-link" href="/contact">Apply Now →</a></div>
+    <div class="program-card reveal"><div class="program-num">03</div><span class="program-icon">🔬</span><div class="program-name">BS Zoology</div><p class="program-desc">Explore the animal kingdom through cell biology, genetics, ecology, and wildlife conservation.</p><a class="program-link" href="/contact">Apply Now →</a></div>
+  </div>
+</section>
+<footer>
+  <p>© 2026 <strong>PGCMuridke.com</strong> · Punjab Group of Colleges, Muridke Campus · All Rights Reserved</p>
+  <p style="margin-top:0.4rem;">BS Computer Science &nbsp;·&nbsp; BS English &nbsp;·&nbsp; BS Zoology</p>
+</footer>
+<div class="toast" id="toast"></div>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

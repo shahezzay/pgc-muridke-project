@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PGC Muridke – Faculty</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"/>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="/">
+    <img src="{{ url_for('static', filename='pgc_logo.jpeg') }}" alt="PGC" style="height:36px;width:36px;object-fit:contain;border-radius:6px;vertical-align:middle;margin-right:6px;" onerror="this.style.display='none'"/>
+    PGC <span>Muridke</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/home">Home</a></li>
+    <li><a href="/programs">Programs</a></li>
+    <li><a href="/faculty" class="active">Faculty</a></li>
+    <li><a href="/contact">Contact Us</a></li>
+    <li><a href="/admin/login" style="color:var(--gold);border:1px solid var(--gold);padding:0.3rem 0.8rem;border-radius:6px;">Admin</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/home">Home</a><a href="/programs">Programs</a><a href="/faculty">Faculty</a><a href="/contact">Contact Us</a><a href="/admin/login">Admin</a>
+</div>
+<section id="faculty">
+  <p class="section-tag">Meet the Team</p>
+  <h2 class="section-title">Our <em>Faculty</em></h2>
+  <p class="section-body">Dedicated educators committed to academic excellence and student success.</p>
+  <div class="faculty-grid">
+    <div class="faculty-card reveal"><div class="faculty-avatar">👨‍💼</div><div class="faculty-name">Dr. Ahmad Raza</div><div class="faculty-dept">Computer Science</div><div class="faculty-qual">PhD (CS) — FAST-NUCES</div></div>
+    <div class="faculty-card reveal"><div class="faculty-avatar">👩‍💼</div><div class="faculty-name">Ms. Saba Noor</div><div class="faculty-dept">English Literature</div><div class="faculty-qual">MPhil English — PU Lahore</div></div>
+    <div class="faculty-card reveal"><div class="faculty-avatar">👨‍🔬</div><div class="faculty-name">Dr. Usman Tariq</div><div class="faculty-dept">Zoology</div><div class="faculty-qual">PhD (Zoology) — QAU</div></div>
+    <div class="faculty-card reveal"><div class="faculty-avatar">👩‍🏫</div><div class="faculty-name">Ms. Fatima Malik</div><div class="faculty-dept">Computer Science</div><div class="faculty-qual">MS (SE) — UET Lahore</div></div>
+  </div>
+</section>
+<footer>
+  <p>© 2026 <strong>PGCMuridke.com</strong> · Punjab Group of Colleges, Muridke Campus · All Rights Reserved</p>
+  <p style="margin-top:0.4rem;">BS Computer Science &nbsp;·&nbsp; BS English &nbsp;·&nbsp; BS Zoology</p>
+</footer>
+<div class="toast" id="toast"></div>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

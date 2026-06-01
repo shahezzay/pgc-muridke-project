@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PGC Muridke – Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"/>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="/">
+    <img src="{{ url_for('static', filename='pgc_logo.jpeg') }}" alt="PGC" style="height:36px;width:36px;object-fit:contain;border-radius:6px;vertical-align:middle;margin-right:6px;" onerror="this.style.display='none'"/>
+    PGC <span>Muridke</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/home" class="active">Home</a></li>
+    <li><a href="/programs">Programs</a></li>
+    <li><a href="/faculty">Faculty</a></li>
+    <li><a href="/contact">Contact Us</a></li>
+    <li><a href="/admin/login" style="color:var(--gold);border:1px solid var(--gold);padding:0.3rem 0.8rem;border-radius:6px;">Admin</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/home">Home</a><a href="/programs">Programs</a><a href="/faculty">Faculty</a><a href="/contact">Contact Us</a><a href="/admin/login">Admin</a>
+</div>
+<section id="home" style="background-image: url('{{ url_for('static', filename='campus.jpeg') }}'); background-size: cover; background-position: center top; background-repeat: no-repeat; position: relative;">
+  <div style="position:absolute;inset:0;background:rgba(0,0,0,0.55);z-index:0;"></div>
+  <div class="hero-content" style="position:relative;z-index:1;">
+    <div class="hero-badge">Est. Punjab Group of Colleges</div>
+    <h1 class="hero-title">Welcome to<br/><em>Punjab College</em><br/>Muridke</h1>
+    <p class="hero-subtitle">Shaping Futures · Building Leaders · Inspiring Excellence</p>
+    <a class="hero-cta" href="/programs">Apply Now →</a>
+  </div>
+  <div class="scroll-hint" style="position:relative;z-index:1;">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    Scroll
+  </div>
+</section>
+<div class="stats-band">
+  <div class="stat-item"><div class="stat-number" data-target="50" data-suffix="+">50+</div><div class="stat-label">Years of Excellence</div></div>
+  <div class="stat-item"><div class="stat-number" data-target="10000" data-suffix="+">10K+</div><div class="stat-label">Alumni Worldwide</div></div>
+  <div class="stat-item"><div class="stat-number" data-target="3" data-suffix="">3</div><div class="stat-label">BS Programs</div></div>
+  <div class="stat-item"><div class="stat-number">#1</div><div class="stat-label">Largest Educational Group</div></div>
+</div>
+<section id="why">
+  <div class="why-grid">
+    <div class="why-left">
+      <p class="section-tag">Why Choose Us</p>
+      <h2 class="section-title">Why Choose <em>PGC Muridke?</em></h2>
+      <p class="section-body" style="margin-bottom:2.5rem;">Punjab Group of Colleges is Pakistan's largest and most respected educational network.</p>
+      <div class="why-features">
+        <div class="feature-card reveal"><div class="feature-icon">🎓</div><div class="feature-text"><h4>HEC-Recognized Programs</h4><p>All BS degrees are fully recognized by HEC Pakistan.</p></div></div>
+        <div class="feature-card reveal"><div class="feature-icon">🏫</div><div class="feature-text"><h4>State-of-the-Art Campus</h4><p>Modern labs, vast library, fully equipped classrooms.</p></div></div>
+        <div class="feature-card reveal"><div class="feature-icon">👨‍🏫</div><div class="feature-text"><h4>Expert Faculty</h4><p>Highly qualified professors with doctoral degrees.</p></div></div>
+        <div class="feature-card reveal"><div class="feature-icon">💼</div><div class="feature-text"><h4>Career Placement Support</h4><p>Connecting graduates with top employers across Pakistan.</p></div></div>
+      </div>
+    </div>
+    <div class="why-visual reveal">
+      <div class="why-visual-box">
+        <blockquote>"Education is the most powerful weapon which you can use to change the world."<cite>— PGC Muridke Vision</cite></blockquote>
+        <div class="why-accent"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>
+  <p>© 2026 <strong>PGCMuridke.com</strong> · Punjab Group of Colleges, Muridke Campus · All Rights Reserved</p>
+  <p style="margin-top:0.4rem;">BS Computer Science &nbsp;·&nbsp; BS English &nbsp;·&nbsp; BS Zoology</p>
+</footer>
+<div class="toast" id="toast"></div>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
